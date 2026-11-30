@@ -10,10 +10,12 @@ public class Saab95 extends Cars{
     }
 
     public void setTurboOn() {
+
         turboOn = true;
     }
 
     public void setTurboOff() {
+
         turboOn = false;
     }
 
